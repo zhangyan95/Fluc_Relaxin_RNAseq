@@ -1,13 +1,5 @@
 #!/bin/bash
 
-# edited by 20240530: 
-#    integrate step1-tirmGalore_hisat2_rmdup_stringtie.sh and step1-tirmGalore_hisat2_stringtie.sh
-# bash ${script_dir}/step1-tirmGalore_hisat2_rmdup_stringtie.sh $project_dir $rawData_suffix $species $rmdup
-
-# edited by 20241212: 加入single end的处理
-# bash ${script_dir}/step1-tirmGalore_hisat2_rmdup_stringtie.sh $project_dir $rawData_suffix $species $rmdup $squencingType
-
-
 projectPath=/mnt/dfc_data3/project/zhangyan/20260522_ZRK_RNAseq
 rawData_suffix="_1.fq.gz"
 species=mouse
